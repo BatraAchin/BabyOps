@@ -1,0 +1,21 @@
+# BabyOps Project Rules
+
+## Technical Decisions
+When making any technical decisions, architecture choices, or implementation decisions, ALWAYS reference and follow the guidelines in `TECH_STACK.md`. This file contains the approved tech stack and architectural patterns for this project.
+
+## Key Context Files
+- `SPEC.md` - Product requirements and feature specifications
+- `TECH_STACK.md` - Technology stack, architecture, and technical constraints
+
+## Tech Stack Adherence
+- Frontend: Use Next.js (App Router) + TypeScript, Tailwind CSS + shadcn/ui
+- Backend: Use Firebase Auth + Firestore (no custom server)
+- Hosting: Deploy to Vercel, Firebase services hosted by Firebase
+- Do NOT introduce new technologies without updating TECH_STACK.md first
+
+## Code Style
+- Follow TypeScript best practices
+- Use Tailwind CSS for styling
+- Use shadcn/ui components when available
+- Maintain mobile-first responsive design
+
